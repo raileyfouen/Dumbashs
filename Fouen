@@ -1,0 +1,132 @@
+# ======== COULEURS ANSI ========
+RED = "\033[31m"
+GREEN = "\033[32m"
+YELLOW = "\033[33m"
+BLUE = "\033[34m"
+MAGENTA = "\033[35m"
+CYAN = "\033[36m"
+RESET = "\033[0m"
+BOLD = "\033[1m"
+UNDERLINE = "\033[4m"
+
+# ======== SYMBOLES DES CARTES ========
+coeur = "\u2665"     # ♥
+carreau = "\u2666"   # ♦
+pique = "\u2660"     # ♠
+trefle = "\u2663"    # ♣
+
+# ======== TITRE ========
+print(f"{YELLOW}{'=' * 60}{RESET}")
+print(f"{CYAN}{'LES RÈGLES DU DUMBASH':^60}{RESET}")
+print(f"{YELLOW}{'=' * 60}{RESET}\n")
+
+print(f"{BOLD}{UNDERLINE}Bienvenue dans le Dumbash !{RESET}")
+print("Voici les règles expliquées simplement.\n")
+
+# ======== BASES ========
+print(f"{MAGENTA}Les bases du jeu :{RESET}")
+print("- Dumbash est un jeu de cartes inspiré du poker.")
+print("- Le but est de terminer avec le moins de points possible.")
+print("- On joue dans le sens des aiguilles d'une montre.")
+print("- Le joueur à gauche de celui qui mélange distribue les cartes.")
+print("- Le joueur à gauche du distributeur commence la partie.\n")
+
+# ======== DUMBASH / CONTRES ========
+print(f"{MAGENTA}Règles du Dumbash et des contres :{RESET}")
+print("- Si un joueur fait Dumbash et gagne, il commencera la manche suivante.")
+print("- Un joueur peut contrer un Dumbash s'il possède moins de 9 points, une paire ou un carré.")
+print("- Si le joueur qui contre perd, il ajoute son score + 25 points.")
+print("- Si le joueur qui contre gagne, c'est le joueur ayant annoncé Dumbash qui ajoute son score + 25 points.")
+print("- Si les deux joueurs ont exactement la même combinaison ou le même nombre de points, personne ne marque de points.\n")
+
+print("Exemple :")
+print("- Je contre avec une paire de 2 et je perds.")
+print("  ➜ Je prends mes points + 25.")
+print("- Deux joueurs ont chacun une paire de 2.")
+print("  ➜ Aucun point n'est ajouté.")
+print("- Les deux joueurs ont 6 points.")
+print("  ➜ Aucun point n'est ajouté.\n")
+
+# ======== SYMBOLES ========
+print(f"{MAGENTA}Symboles des cartes :{RESET}")
+print(f"♥ : {RED}{coeur}{RESET}")
+print(f"♦ : {RED}{carreau}{RESET}")
+print(f"♠ : {BLUE}{pique}{RESET}")
+print(f"♣ : {BLUE}{trefle}{RESET}\n")
+
+# ======== POINTS ========
+print(f"{MAGENTA}Règles des points :{RESET}")
+print("- Plus de 150 points : vous perdez.")
+print("- 50 points : retour à 0.")
+print("- 100 points : retour à 50.")
+print("- 150 points : retour à 100.\n")
+
+# ======== GAGNER ========
+print(f"{MAGENTA}Comment faire Dumbash :{RESET}")
+print("- Pour annoncer Dumbash, il faut avoir moins de 9 points en main.")
+print("- Comme au UNO, il faut annoncer « DUMBASH » avant de terminer.\n")
+
+# ======== SUITES ========
+print(f"{MAGENTA}Les suites :{RESET}")
+print("- Une suite est composée de cartes qui se suivent.")
+print("- Exemples :")
+print("  • 2 - 3 - 4")
+print("  • 5 - 6 - 7")
+print("  • Valet - Dame - Roi")
+print("- Une suite peut être posée en une seule fois.\n")
+
+# ======== CARRE ========
+print(f"{MAGENTA}Le carré :{RESET}")
+print("- Un carré = 4 cartes identiques.")
+print("- Avec un carré, vous pouvez faire Dumbash même si vous dépassez 9 points.")
+print(f"Exemple : {BLUE}{pique * 4}{RESET}\n")
+
+# ======== COULEURS ========
+print(f"{MAGENTA}Les symboles :{RESET}")
+print("Les symboles peuvent également former une combinaison.\n")
+
+print("Exemples :")
+print(f"{RED}{coeur * 4}{RESET}")
+print(f"{RED}{carreau * 4}{RESET}")
+print(f"{BLUE}{pique * 4}{RESET}")
+print(f"{BLUE}{trefle * 4}{RESET}\n")
+
+# ======== PAIRE ========
+print(f"{MAGENTA}La paire :{RESET}")
+print("- Une paire = 2 cartes identiques.")
+print("- Une paire peut être posée d'un seul coup.")
+print(f"Exemple : {RED}{coeur * 2}{RESET}")
+print("- Après avoir posé une paire, vous devez piocher :")
+print("  • soit dans la pioche ;")
+print("  • soit dans la dernière carte posée.\n")
+
+# ======== BRELAN ========
+print(f"{MAGENTA}Le brelan :{RESET}")
+print("- Un brelan = 3 cartes identiques.")
+print(f"Exemple : 3 cartes de {RED}{carreau}{RESET}.")
+print("- Le brelan est plus fort qu'une paire.\n")
+
+# ======== CARRE ========
+print(f"{MAGENTA}Le carré :{RESET}")
+print("- Un carré = 4 cartes identiques.")
+print(f"Exemple : 4 cartes de {BLUE}{pique}{RESET}.")
+print("- Le carré est plus fort qu'un brelan et qu'une paire.\n")
+
+# ======== SUITES ========
+print(f"{MAGENTA}Suite déjà posée :{RESET}")
+print("- Si un joueur pose une suite,")
+print("- vous ne pouvez récupérer que la plus grande carte.")
+print("Exemple :")
+print("Suite : 1 - 2 - 3")
+print("Vous ne pouvez récupérer que le 3.\n")
+
+# ======== CONSEILS ========
+print(f"{MAGENTA}Conseils :{RESET}")
+print("- Jouez vos combinaisons intelligemment.")
+print("- Pensez toujours à repiocher après avoir joué.")
+print("- Essayez de garder des cartes qui pourront servir à faire Dumbash.\n")
+
+# ======== FIN ========
+print(f"{YELLOW}{'=' * 60}{RESET}")
+print(f"{CYAN}{BOLD}{UNDERLINE}{'FIN DES RÈGLES':^60}{RESET}")
+print(f"{YELLOW}{'=' * 60}{RESET}")
